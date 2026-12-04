@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="title description">
+  <title id="title">Cross-project Google Cloud VPC Network Peering</title>
+  <desc id="description">Two custom VPCs use reciprocal IPv4 peering. The verified ICMP test runs from vm-b in Project B to vm-a in Project A.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L9 4.5L0 9Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="#f1f5f9"/>
+  <g font-family="Arial, sans-serif" fill="#172554">
+    <text x="34" y="52" font-size="26" font-weight="700">Cross-project VPC Network Peering</text>
+    <rect x="34" y="82" width="334" height="240" rx="14" fill="#fff" stroke="#94a3b8"/>
+    <rect x="592" y="82" width="334" height="240" rx="14" fill="#fff" stroke="#94a3b8"/>
+    <g font-size="20" font-weight="700">
+      <text x="54" y="120">Project A</text><text x="612" y="120">Project B</text>
+    </g>
+    <g font-size="15" fill="#334155">
+      <text x="54" y="147">network-a · us-west1</text><text x="612" y="147">network-b · us-east4</text>
+    </g>
+    <rect x="54" y="167" width="294" height="131" rx="10" fill="#e6efff"/>
+    <rect x="612" y="167" width="294" height="131" rx="10" fill="#e6efff"/>
+    <g font-size="15">
+      <text x="70" y="196">network-a-subnet · 10.0.0.0/16</text>
+      <text x="628" y="196">network-b-subnet · 10.8.0.0/16</text>
+      <text x="70" y="256" font-weight="700">vm-a · 10.0.0.2</text>
+      <text x="628" y="256" font-weight="700">vm-b · 10.8.0.2</text>
+    </g>
+    <path d="M368 161H592" stroke="#2563eb" stroke-width="3"/>
+    <g text-anchor="middle" font-size="15">
+      <text x="480" y="134" font-weight="700">Reciprocal IPv4 peering</text>
+      <text x="480" y="185">peer-ab / peer-ba</text>
+      <text x="480" y="235" font-weight="700" fill="#0f766e">Private ICMP test</text>
+      <text x="480" y="278" fill="#0f766e">vm-b to vm-a</text>
+    </g>
+    <path d="M612 251H348" stroke="#0f766e" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="34" y="366" font-size="15" fill="#334155">Observed result · 5 replies from 5 packets · 0% packet loss</text>
+  </g>
+</svg>
